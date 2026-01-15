@@ -1,4 +1,5 @@
 
+```md
 # 🧑‍💻 Online Examination System
 
 A web-based **Online Examination System** developed using **Python and Django** that enables digital exam creation, management, and evaluation through a structured and user-friendly interface.
@@ -7,8 +8,7 @@ A web-based **Online Examination System** developed using **Python and Django** 
 
 ## 📌 Project Overview
 
-The **Online Examination System** automates the traditional examination process by providing a digital platform where exams can be conducted efficiently and securely. 
-It reduces manual effort, minimizes errors, and improves accessibility for students and administrators.
+The **Online Examination System** automates the traditional examination process by providing a digital platform where exams can be conducted efficiently and securely. It reduces manual effort, minimizes errors, and improves accessibility for students and administrators.
 
 This project demonstrates real-world implementation of **Django backend development**, database management, and web application architecture, making it suitable for **final-year academic submission** and **portfolio showcase**.
 
@@ -21,6 +21,8 @@ This project demonstrates real-world implementation of **Django backend developm
 - To manage exam questions and responses using a database  
 - To apply Django framework concepts in a real project  
 - To create a scalable foundation for future exam systems  
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -50,6 +52,7 @@ This architecture ensures clean code structure, scalability, and maintainability
 
 ## 📁 Project Structure
 
+```
 
 online-examination-system/
 │
@@ -67,6 +70,9 @@ online-examination-system/
 ├── db.sqlite3               # Database file
 └── README.md
 
+````
+
+---
 
 ## ✨ Features
 
@@ -77,6 +83,7 @@ online-examination-system/
 - Admin panel for managing exam data  
 - Server-side processing using Django  
 
+---
 
 ## 🔐 Security
 
@@ -138,7 +145,7 @@ http://127.0.0.1:8000/
 
 ---
 
-##📚 Learning Outcomes
+## 📚 Learning Outcomes
 
 * Django framework fundamentals
 * Backend development using Python
@@ -148,7 +155,7 @@ http://127.0.0.1:8000/
 
 ---
 
-📌 Use Case
+## 📌 Use Case
 
 * Final Year BSc IT / BCA / MCA Project
 * Academic demonstration of Django
@@ -159,7 +166,7 @@ http://127.0.0.1:8000/
 
 ## 👨‍💻 Author
 
-Rachit Desai(22bsit022)
+**Rachit Desai**
 BSc IT – Final Year
 Python & Django Developer
 
@@ -168,3 +175,6 @@ Python & Django Developer
 ## 📜 License
 
 This project is licensed under the **MIT License**.
+
+```
+

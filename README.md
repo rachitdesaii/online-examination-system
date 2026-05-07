@@ -1,4 +1,4 @@
-
+ 
 # 🧑‍💻 Online Examination System
 
 A web-based **Online Examination System** developed using **Python and Django** that enables digital exam creation, management, and evaluation through a structured and user-friendly interface.
